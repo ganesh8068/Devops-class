@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ganesh Lokhande — Profile</title>
+    <!-- Tailwind CDN for utilities -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Local CSS for small custom tweaks -->
+    <link rel="stylesheet" href="tailwind.css" />
+  </head>
+  <body
+    class="bg-gradient-to-br from-slate-50 to-sky-50 min-h-screen flex items-center justify-center p-6"
+  >
+    <main class="max-w-xl w-full">
+      <section
+        class="bg-white/90 backdrop-blur-md shadow-lg rounded-2xl p-8 sm:p-10"
+      >
+        <header class="flex items-center gap-4">
+          <div
+            class="w-20 h-20 rounded-full bg-gradient-to-tr from-indigo-500 to-purple-500 flex items-center justify-center text-white text-3xl font-bold"
+          >
+            G
+          </div>
+          <div>
+            <h1 class="text-2xl font-semibold text-slate-800">
+              Ganesh Lokhande
+            </h1>
+            <p class="text-sm text-slate-500">Student Profile</p>
+          </div>
+        </header>
+
+        <dl class="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2">
+          <div class="p-4 bg-slate-50 rounded-lg">
+            <dt class="text-xs text-slate-500">Roll No</dt>
+            <dd class="mt-1 text-lg font-medium text-slate-800">56</dd>
+          </div>
+          <div class="p-4 bg-slate-50 rounded-lg">
+            <dt class="text-xs text-slate-500">Semester</dt>
+            <dd class="mt-1 text-lg font-medium text-slate-800">5</dd>
+          </div>
+          <div class="p-4 bg-slate-50 rounded-lg sm:col-span-2">
+            <dt class="text-xs text-slate-500">Address</dt>
+            <dd class="mt-1 text-lg font-medium text-slate-800">
+              Antop Hill Church, Mumbai
+            </dd>
+          </div>
+          <div class="p-4 bg-slate-50 rounded-lg sm:col-span-2">
+            <dt class="text-xs text-slate-500">CGPI</dt>
+            <dd class="mt-1 text-lg font-medium text-slate-800">6.9</dd>
+          </div>
+        </dl>
+
+        <footer class="mt-6 flex items-center justify-between">
+          <small class="text-xs text-slate-400"
+            >Generated on:
+            <!-- date filled by JS -->
+            <span id="date"></span
+          ></small>
+          <div class="flex items-center gap-3">
+            <button
+              id="printBtn"
+              class="px-3 py-1.5 rounded-md bg-indigo-600 text-white text-sm hover:bg-indigo-700"
+            >
+              Print
+            </button>
+            <a href="#" class="text-sm text-indigo-600 hover:underline"
+              >Contact</a
+            >
+          </div>
+        </footer>
+      </section>
+    </main>
+
+    <script>
+      // Fill the generated date
+      document.getElementById("date").textContent =
+        new Date().toLocaleDateString();
+      document
+        .getElementById("printBtn")
+        .addEventListener("click", () => window.print());
+    </script>
+  </body>
+</html>
+
